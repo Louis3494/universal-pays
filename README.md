@@ -1,2 +1,1 @@
-# universal-pays
-Backend for Universal Payment Request App
+cd path/to/your/backend-folder
